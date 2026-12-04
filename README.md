@@ -37,12 +37,12 @@ class TusharRanjan:
 
 </div>
 
-## ◈ ACTIVITY PULSE
+<!--## ◈ ACTIVITY PULSE
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D0B1A&title_color=00D9FF&icon_color=FF4D9D&text_color=E8E8F0&ring_color=9B5DE5" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D0B1A&ring=FF4D9D&fire=FFB703&currStreakLabel=00D9FF&sideLabels=E8E8F0&dates=8D8DA3&stroke=0D0B1A" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D0B1A&ring=FF4D9D&fire=FFB703&currStreakLabel=00D9FF&sideLabels=E8E8F0&dates=8D8DA3&stroke=0D0B1A" />-->
 
 </div>
 
